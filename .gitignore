@@ -115,3 +115,7 @@ InitTestScene*.unity*
 
 # Written by the Performance Testing package when tests run
 /[Aa]ssets/[Rr]esources/PerformanceTestRun*
+
+# Assignment documents and dev screenshots stay local; the repo holds only the game
+/Docs/
+/Screenshots/
