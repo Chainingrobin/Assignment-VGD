@@ -10,11 +10,13 @@ using UnityEngine.InputSystem.UI;
 /// discoveries that the assignment brief's UI features ask for.
 /// </summary>
 /// <remarks>
-/// <para><b>Two pages.</b> <i>Satchel</i>: potions and elemental tomes, with the Wubucks purse. <i>Journal</i>: every
-/// memory and found page (ledger pages, plaques, the Tallyman rhyme). Selecting an icon shows its title and its lore
-/// text from the item's <see cref="ItemData"/> asset, so items carry the story as well as the mechanics.</para>
-/// <para><b>Story role (GDD section 5).</b> The journal is where backstory and clues accumulate at the player's own
-/// pace; every page points at who Abe really is, so the player can piece the twist together before the Sanctum.</para>
+/// <para><b>Three pages.</b> <i>Satchel</i>: potions and elemental tomes, with the Wubucks purse. <i>Journal</i>: every
+/// memory and found page (Abe's ledger, the Tallyman rhyme, fragments of Wulang's own past). <i>Guide</i>: every
+/// one-time tip from <see cref="Tutorials"/>. Selecting an icon shows its title and its lore text from the item's
+/// <see cref="ItemData"/> asset, so items carry the story as well as the mechanics.</para>
+/// <para><b>Story role (GDD section 6).</b> The journal is where backstory and clues accumulate at the player's own
+/// pace; Abe's memories and Wulang's own fragments sit side by side and don't agree, so the player can piece the twist
+/// together before the Sanctum.</para>
 /// <para>Opening it pauses the player and frees the cursor; Tab closes it. It won't open over a cutscene or a
 /// conversation.</para>
 /// </remarks>
